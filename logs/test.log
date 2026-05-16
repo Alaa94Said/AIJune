@@ -3159,3 +3159,29 @@
 2026-02-16 10:04:05.940 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@16d07cf3: 5 ms
 2026-02-16 10:04:05.944 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@364fd4ae: 4 ms
 2026-02-16 10:04:05.944 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@245253d8: 0 ms
+2026-05-16 10:42:29.817 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 136.0.7103.113 (resolved driver for Chrome 136)
+2026-05-16 10:42:29.957 [main] INFO  io.github.bonigarcia.wdm.online.Downloader - Downloading https://storage.googleapis.com/chrome-for-testing-public/136.0.7103.113/mac-arm64/chromedriver-mac-arm64.zip
+2026-05-16 10:42:33.623 [main] INFO  io.github.bonigarcia.wdm.online.Downloader - Extracting driver from compressed file chromedriver-mac-arm64.zip
+2026-05-16 10:42:33.788 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/lillys/.cache/selenium/chromedriver/mac-arm64/136.0.7103.113/chromedriver
+2026-05-16 10:42:40.389 [main] INFO  tests.CreateCourseE2ETest - Browser launched successfully.
+2026-05-16 10:42:40.416 [main] INFO  tests.CreateCourseE2ETest - Starting Course Creation E2E Test.
+2026-05-16 10:42:40.418 [main] INFO  tests.CreateCourseE2ETest - Logging in as Admin.
+2026-05-16 10:42:40.430 [main] INFO  pages.LoginPage - Attempting login with email: a.Abdelaal2@classera.com
+2026-05-16 10:42:43.406 [main] INFO  pages.LoginPage - Login button clicked
+2026-05-16 10:42:43.406 [main] INFO  tests.CreateCourseE2ETest - Navigating to Course Creation Page.
+2026-05-16 10:42:43.407 [main] INFO  pages.AdminDashboardPage - Opening Courses list
+2026-05-16 10:42:47.131 [main] INFO  pages.CoursesListPage - Clicking Create Course button
+2026-05-16 10:42:48.261 [main] INFO  pages.CourseCreationPage - Selecting General Live Course
+2026-05-16 10:42:49.526 [main] INFO  pages.CourseCreationPage - General Live Course selected
+2026-05-16 10:42:49.638 [main] INFO  pages.CourseCreationPage - Title entered: AutomationCourse_1778917360388
+2026-05-16 10:42:49.908 [main] INFO  pages.CourseCreationPage - Category selected
+2026-05-16 10:42:52.424 [main] INFO  pages.CourseCreationPage - Trainer selected
+2026-05-16 10:43:01.231 [main] INFO  pages.CourseCreationPage - Enrollment button hidden
+2026-05-16 10:43:01.445 [main] INFO  pages.CourseCreationPage - Next button clicked
+2026-05-16 10:43:01.445 [main] INFO  tests.CreateCourseE2ETest - Entering short description.
+2026-05-16 10:43:01.446 [main] INFO  pages.CourseDescriptionPage - Entering short description: Automation Test Course
+2026-05-16 10:43:01.635 [main] INFO  pages.CourseDescriptionPage - Clicking Next button on Course Description page
+2026-05-16 10:43:01.831 [main] INFO  pages.CourseDescriptionPage - Next clicked successfully
+2026-05-16 10:43:01.832 [main] INFO  tests.CreateCourseE2ETest - Entering course and registration dates.
+2026-05-16 10:43:11.334 [main] INFO  tests.CreateCourseE2ETest - Course created successfully
+2026-05-16 10:43:11.335 [main] INFO  tests.CreateCourseE2ETest - Clearing session and switching user.
